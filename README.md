@@ -42,6 +42,8 @@ Trabalho com SEO técnico, SEO local e GEO, que é a otimização para as respos
 - Construo sites em **Next.js com Payload CMS** para quem quer sair do WordPress lento.
 - Escrevo sobre <a href="https://seohenriqueholanda.com.br/blog/categoria/seo" target="_blank" rel="noopener noreferrer">SEO</a>, <a href="https://seohenriqueholanda.com.br/blog/categoria/geo" target="_blank" rel="noopener noreferrer">GEO</a> e <a href="https://seohenriqueholanda.com.br/blog/categoria/publicidade-medica" target="_blank" rel="noopener noreferrer">publicidade médica</a> no <a href="https://seohenriqueholanda.com.br/blog" target="_blank" rel="noopener noreferrer">meu blog</a>.
 - Mantenho a <a href="https://discord.gg/qyRjauZwD3" target="_blank" rel="noopener noreferrer">Comunidade SEO e GEO no Discord</a>, onde eu sempre apareço para conversar.
+- Criei o <a href="https://seoborg.com.br" target="_blank" rel="noopener noreferrer">SEOBORG</a>, um método de auditoria de SEO para sites de saúde: 253 critérios, com módulos próprios para as regras do CFM e do CFO.
+- Palestrei no Palco Técnico do <a href="https://seohenriqueholanda.com.br/blog/seo-summit-2026-palestra-mensuracao-seo-local" target="_blank" rel="noopener noreferrer">SEO Summit 2026</a>, em São Paulo.
 - Sou mentor de SEO e GEO no <a href="https://enois.ia.br/perfil/henrique-holanda-da-silva" target="_blank" rel="noopener noreferrer">Énóis</a>.
 
 ## <a name="servicos"><img src="./assets/h-servicos.svg" width="30" height="30" alt="" /></a> O que eu faço
@@ -53,21 +55,28 @@ Trabalho com SEO técnico, SEO local e GEO, que é a otimização para as respos
 
 <p align="right"><a href="https://seohenriqueholanda.com.br/servicos" target="_blank" rel="noopener noreferrer">Veja os serviços no site</a></p>
 
+## <a name="numeros"><img src="./assets/h-numeros.svg" width="30" height="30" alt="" /></a> Em números
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/numeros-celular.svg" />
+  <img src="./assets/numeros.svg" width="1200" alt="93 artigos no blog, SEO, GEO e publicidade médica. 77 repositórios, no GitHub, quase todos privados. 44 sites versionados, cada um com o seu repositório. 253 critérios no SEOBORG, auditoria para sites de saúde. Números conferidos em 15 de novembro de 2026." />
+</picture>
+
 ## <a name="ferramentas"><img src="./assets/h-ferramentas.svg" width="30" height="30" alt="" /></a> Ferramentas do dia a dia
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/ferramentas-celular.svg" />
-  <img src="./assets/ferramentas.svg" width="1200" alt="Medir: Google Search Console, Google Analytics 4, PageSpeed e CrUX, Ubersuggest, Perfil da Empresa no Google. Construir: Next.js, Payload CMS, WordPress e Rank Math, Schema.org (JSON-LD), llms.txt. Automatizar: Claude Code, Python, GitHub Actions, Google Cloud (Vertex AI)." />
+  <img src="./assets/ferramentas.svg" width="1200" alt="Medir: Google Search Console, Google Analytics 4, PageSpeed e CrUX, Ubersuggest, Perfil da Empresa no Google. Construir: Next.js, Payload CMS, WordPress e Rank Math, Schema.org (JSON-LD), llms.txt. Automatizar: Claude Code, Python, Playwright, GitHub Actions, Google Cloud (Vertex AI), SEOBORG." />
 </picture>
 
-## <a name="palestra"><img src="./assets/h-palestra.svg" width="30" height="30" alt="" /></a> Próxima palestra
+## <a name="palestra"><img src="./assets/h-palestra.svg" width="30" height="30" alt="" /></a> Palestras
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/palestra-celular.svg" />
-  <img src="./assets/palestra.svg" width="1200" alt="SEO Summit 2026, Palco Técnico, 5 de novembro de 2026, às 18h40, na ESPM em São Paulo. Palestra: O abismo entre ser encontrado e ser escolhido." />
+  <img src="./assets/palestra.svg" width="1200" alt="Palestra realizada no SEO Summit 2026, Palco Técnico, 5 de novembro de 2026, às 18h40, na ESPM em São Paulo. Palestra: O abismo entre ser encontrado e ser escolhido." />
 </picture>
 
-No **SEO Summit 2026** eu falo sobre mensuração de SEO local: como saber, com dados, se o SEO funcionou de verdade.
+No **SEO Summit 2026**, em 5 de novembro, falei sobre mensuração de SEO local: como saber, com dados, se o SEO funcionou de verdade. <a href="https://seohenriqueholanda.com.br/blog/seo-summit-2026-palestra-mensuracao-seo-local" target="_blank" rel="noopener noreferrer">Leia como foi a palestra</a>.
 
 ## <a name="faq"><img src="./assets/h-faq.svg" width="30" height="30" alt="" /></a> Perguntas frequentes
 
