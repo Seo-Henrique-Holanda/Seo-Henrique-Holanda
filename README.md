@@ -138,7 +138,7 @@ Já funciona num instituto de ensino em saúde, com painel de retorno sobre o in
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/ferramentas-celular.svg" />
-  <img src="./assets/ferramentas.svg" width="1200" alt="Medir: Google Search Console, Google Analytics 4, Google Tag Manager, Looker Studio, PageSpeed e CrUX, Perfil da Empresa no Google. Construir: Next.js, Payload CMS, Node.js, Cloudflare, WordPress e Rank Math, Schema.org (JSON-LD), llms.txt. Automatizar: Claude Code, Python, Playwright, GitHub Actions, Google Cloud (Vertex AI), SEOBORG." />
+  <img src="./assets/ferramentas.svg" width="1200" alt="Medir: Google Search Console, Google Analytics 4, Google Tag Manager, Looker Studio, PageSpeed e CrUX, Perfil da Empresa no Google. Construir: Next.js, Payload CMS, Qualquer CMS, Node.js, Cloudflare, Schema.org (JSON-LD), llms.txt, Pronto para agentes de IA (nível 5). Automatizar: SEOBORG, Claude Code, Python, Playwright, GitHub Actions, Google Cloud (Vertex AI)." />
 </picture>
 
 ## <a name="palestra"><img src="./assets/h-palestra.svg" width="30" height="30" alt="" /></a> Palestras
