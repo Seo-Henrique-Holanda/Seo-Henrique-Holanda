@@ -97,17 +97,10 @@ Dá para contratar de três jeitos: um serviço à parte, o **acompanhamento men
 
 O GA4 mede visitas e eventos, mas não sabe se a pessoa virou paciente. Essa resposta mora no CRM e na agenda da clínica, longe do site. O **Origem do Lead** faz a origem da visita viajar junto com o contato até o fechamento, e volta com o resultado para o painel.
 
-```mermaid
-flowchart LR
-    A["Visita ao site<br/>UTM, gclid, fbclid, referrer"] --> B["origem.js<br/>primeira e última origem"]
-    B --> C["Formulário<br/>campos ocultos"]
-    B --> D["WhatsApp<br/>código na mensagem"]
-    C --> E["Coletor<br/>Node.js + SQLite"]
-    D --> E
-    E --> F["CRM da clínica<br/>ou CRM próprio"]
-    F --> G["Agenda<br/>agendou, compareceu"]
-    G --> H["Painel<br/>paciente e custo por canal"]
-```
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/fluxo-celular.svg" />
+  <img src="./assets/fluxo.svg" width="1200" alt="Como funciona o Origem do Lead: 1. Visita: UTM, clique do anúncio e site de origem. 2. origem.js: guarda a primeira e a última origem. 3. Contato: formulário ou WhatsApp com código. 4. Coletor: Node.js e SQLite juntam tudo. 5. CRM e agenda: agendou, compareceu, fechou. 6. Painel: pacientes e custo por canal." />
+</picture>
 
 **Como funciona**
 
